@@ -1,0 +1,154 @@
+[
+  {
+    "difficulty": "easy",
+    "word": "mouse",
+    "advice": "Used to move the cursor on a computer screen"
+  },
+  {
+    "difficulty": "easy",
+    "word": "email",
+    "advice": "A method of exchanging digital messages"
+  },
+  {
+    "difficulty": "easy",
+    "word": "login",
+    "advice": "Used to access an account or system"
+  },
+  {
+    "difficulty": "easy",
+    "word": "cloud",
+    "advice": "Remote storage accessible via the internet"
+  },
+  {
+    "difficulty": "easy",
+    "word": "virus",
+    "advice": "A malicious program that spreads between systems"
+  },
+  {
+    "difficulty": "easy",
+    "word": "bytes",
+    "advice": "A unit of digital information"
+  },
+  {
+    "difficulty": "easy",
+    "word": "debug",
+    "advice": "The process of removing errors from code"
+  },
+  {
+    "difficulty": "easy",
+    "word": "linux",
+    "advice": "An open-source operating system"
+  },
+  {
+    "difficulty": "easy",
+    "word": "token",
+    "advice": "Used for authentication in secure systems"
+  },
+  {
+    "difficulty": "easy",
+    "word": "cache",
+    "advice": "Stores frequently used data for quick access"
+  },
+
+  {
+    "difficulty": "medium",
+    "word": "backend",
+    "advice": "The server side of a web application"
+  },
+  {
+    "difficulty": "medium",
+    "word": "compile",
+    "advice": "Convert code into executable format"
+  },
+  {
+    "difficulty": "medium",
+    "word": "network",
+    "advice": "A group of interconnected computers"
+  },
+  {
+    "difficulty": "medium",
+    "word": "cookies",
+    "advice": "Store user data in the browser"
+  },
+  {
+    "difficulty": "medium",
+    "word": "browser",
+    "advice": "Used to access web pages"
+  },
+  {
+    "difficulty": "medium",
+    "word": "python",
+    "advice": "A popular high-level programming language"
+  },
+  {
+    "difficulty": "medium",
+    "word": "server",
+    "advice": "Provides services or resources to other devices"
+  },
+  {
+    "difficulty": "medium",
+    "word": "boolean",
+    "advice": "A data type with two values: true or false"
+  },
+  {
+    "difficulty": "medium",
+    "word": "hosting",
+    "advice": "Service that stores websites on the internet"
+  },
+  {
+    "difficulty": "medium",
+    "word": "router",
+    "advice": "Directs data packets across networks"
+  },
+
+  {
+    "difficulty": "hard",
+    "word": "algorithm",
+    "advice": "A step-by-step procedure for solving a problem"
+  },
+  {
+    "difficulty": "hard",
+    "word": "firewall",
+    "advice": "Blocks unauthorized access to a network"
+  },
+  {
+    "difficulty": "hard",
+    "word": "encryption",
+    "advice": "Converts data into a secure format"
+  },
+  {
+    "difficulty": "hard",
+    "word": "middleware",
+    "advice": "Software that connects different applications"
+  },
+  {
+    "difficulty": "hard",
+    "word": "interface",
+    "advice": "A shared boundary between systems or components"
+  },
+  {
+    "difficulty": "hard",
+    "word": "recursion",
+    "advice": "A function that calls itself"
+  },
+  {
+    "difficulty": "hard",
+    "word": "compiler",
+    "advice": "Translates source code into machine code"
+  },
+  {
+    "difficulty": "hard",
+    "word": "framework",
+    "advice": "A platform for developing software applications"
+  },
+  {
+    "difficulty": "hard",
+    "word": "container",
+    "advice": "A lightweight, standalone executable software package"
+  },
+  {
+    "difficulty": "hard",
+    "word": "protocol",
+    "advice": "A set of rules for data exchange"
+  }
+]
